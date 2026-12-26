@@ -108,12 +108,16 @@ Academic project using 731 historical UK petrol sales observations to study repl
 
 ### [Crypto Market Intelligence Pipeline](https://github.com/A625A/Crypto-Market-Intelligence-Pipeline)
 
-Multi-source data pipeline for BTC, ETH and SOL research, combining market, macroeconomic and sentiment data into daily modeling features.
+Data pipeline and dashboard for BTC, ETH and SOL. It combines market, macroeconomic and sentiment data for research, forecasts the next day from Binance prices, and tests each forecast on past days.
 
 - Implemented time-aware feature engineering, source validation, auditable news snapshots and FinBERT sentiment features.
-- Predictive model training, walk-forward evaluation and backtesting are planned stages, not completed results.
+- The 80% price range contained 80.0% of 4,290 daily closes in a backtest from January 2023 to November 2026.
+- The move size forecast missed by 1.73 percentage points on average over 96 days, against 2.14 for assuming the same move as today.
+- Up or down calls did not reliably beat a simple guess, even after testing news, Fear & Greed, longer history and buying pressure.
 
-`Python` `Pandas` `NumPy` `Parquet` `FinBERT` `Pytest`
+These are results on past days, not live performance or trading returns.
+
+`Python` `Pandas` `NumPy` `scikit-learn` `Streamlit` `Parquet` `FinBERT` `Pytest`
 
 
 ## Additional Projects
