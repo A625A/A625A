@@ -4,7 +4,7 @@
 
 **Data Science Engineering student at Universidad del Valle de Guatemala (UVG)**
 
-I work on applied statistics, machine learning, data engineering, and backend development through academic, personal, and hackathon projects. I am particularly interested in building reliable data pipelines and integrating analytical models into software systems.
+I work on applied statistics, machine learning, data engineering, and backend development through academic, personal, and hackathon projects. I am particularly interested in building reliable data pipelines and integrating analytical models into software systems
 
 [LinkedIn](https://www.linkedin.com/in/andrew-arrivillaga-arana-2a898a340/) · [Email](mailto:andrewalexander05626@gmail.com)
 
